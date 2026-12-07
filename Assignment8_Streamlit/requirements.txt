@@ -1,0 +1,3 @@
+streamlit
+# pandas 3.x DLLs are blocked by Windows Smart App Control on this machine; 2.3.x works
+pandas<3
